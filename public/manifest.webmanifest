@@ -1,0 +1,15 @@
+{
+  "name": "Dear Wish",
+  "short_name": "Dear Wish",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#ec6f9d",
+  "background_color": "#fff7fa",
+  "display": "standalone"
+}
